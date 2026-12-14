@@ -1,0 +1,28 @@
+# Environment variables (maxfiy token va URL lar)
+.env
+*.env
+.env.*
+!.env.example
+
+# Firebase Service Account kalitlari
+serviceAccountKey.json
+**/serviceAccountKey.json
+*service*account*.json
+*firebase-adminsdk*.json
+
+# Python va kesh fayllari
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE va OS fayllari
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
